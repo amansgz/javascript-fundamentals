@@ -29,7 +29,7 @@ This is a solution to the [Article preview component challenge on Frontend Mento
 
 ### Links
 
-- Live site URL: [https://fem-collection.github.io/article-preview-component](https://fem-collection.github.io/article-preview-component)
+- Live site URL: [https://amansgz.github.io/javascript-fundamentals/article-preview-component/index.html](https://amansgz.github.io/javascript-fundamentals/article-preview-component/index.html)
 - Solution URL: [https://www.frontendmentor.io/solutions/article-preview-component-nCvBdLdgx-](https://www.frontendmentor.io/solutions/article-preview-component-nCvBdLdgx-)
 
 ## My process

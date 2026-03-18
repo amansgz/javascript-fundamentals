@@ -34,11 +34,10 @@ Users should be able to:
 
 ![Desktop screenshot](./screenshots/desktop/desktop-screenshot.png)
 
-[view screenshots](./screenshots)
-
 ### Links
 
-- Live Site URL: [https://fem-solutions.github.io/newsletter-sign-up-with-success-message](https://fem-solutions.github.io/newsletter-sign-up-with-success-message)
+- Live Site URL: [https://amansgz.github.io/javascript-fundamentals/newsletter-sign-up-with-success-message/index.html](https://amansgz.github.io/javascript-fundamentals/newsletter-sign-up-with-success-message/index.html)
+
 - Solution URL: [https://www.frontendmentor.io/solutions/newsletter-sign-up-with-success-message-IaNp1at8fD](https://www.frontendmentor.io/solutions/newsletter-sign-up-with-success-message-IaNp1at8fD)
 
 ## My process

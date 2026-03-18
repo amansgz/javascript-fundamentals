@@ -40,7 +40,9 @@ Your users should be able to:
 
 ### Links
 
-- Live site URL: [https://fem-solutions.github.io/time-tracking-dashboard](https://fem-solutions.github.io/time-tracking-dashboard)
+- Live site URL: [https://amansgz.github.io/javascript-fundamentals/time-tracking-dashboard/index.html](https://amansgz.github.io/javascript-fundamentals/time-tracking-dashboard/index.html)
+
+- Solution URL: [https://www.frontendmentor.io/solutions/time-tracking-dashboard-FVv9fG3T6B](https://www.frontendmentor.io/solutions/time-tracking-dashboard-FVv9fG3T6B)
 
 ## My process
 
