@@ -1,0 +1,54 @@
+/* ===================================
+   author.css  
+  ==================================== */
+
+@import "./is-active.css";
+
+.article__author {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: var(--spacing-md) var(--spacing-lg);
+
+  background-color: var(--clr-bg-author);
+  border-radius: 0 0 var(--border-radius-sm) var(--border-radius-sm);
+}
+
+.article__author-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.article__author-avatar {
+  inline-size: 2.7rem;
+  block-size: 2.7rem;
+  border-radius: 50%;
+  box-shadow: var(--shadow-subtle);
+}
+
+.article__author-name {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-very-dark);
+  line-height: 1.6;
+}
+
+.article__date {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  color: var(--clr-text-light);
+}
+
+/*-------------------------- *\
+  #MEDIA-QUERIES 
+\*---------------------------*/
+
+@media (min-width: 48rem) {
+  .article__author {
+    position: relative; /* for tooltip */
+    padding-block-end: var(--spacing-lg);
+    border-radius: 0 0 var(--border-radius-sm) 0;
+  }
+}

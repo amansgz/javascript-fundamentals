@@ -1,0 +1,23 @@
+/* ===================================
+   footer.css 
+  ==================================== */
+
+.footer {
+  padding-block: var(--spacing-sm);
+
+  text-align: center;
+}
+
+.attribution {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-very-dark);
+}
+
+.attribution__link {
+  text-decoration: none;
+}
+
+.attribution__link:hover,
+.attribution__link:focus-visible {
+  text-decoration: underline;
+}

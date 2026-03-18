@@ -1,0 +1,40 @@
+/* ===================================
+   button.css  
+  ==================================== */
+
+@import "./is-active.css";
+
+.share-button {
+  display: flex; /* to align share icon */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  inline-size: 2.7rem;
+  block-size: 2.7rem;
+
+  border: none;
+  background-color: var(--clr-bg-button);
+  color: var(--clr-text-light);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: var(--shadow-subtle);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/*-------------------------- *\
+  #MEDIA-QUERIES 
+\*---------------------------*/
+
+@media (min-width: 48rem) {
+  .share-button:hover {
+    background-color: var(--clr-hover);
+  }
+
+  .share-button:hover,
+  .is-active .share-button {
+    color: var(--clr-text-white);
+  }
+}

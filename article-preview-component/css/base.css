@@ -1,0 +1,76 @@
+/* ===================================
+   base.css - Fundamental Styles
+  ==================================== */
+
+/* -----------------------------------
+  1. RESET
+  ------------------------------------ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-inline-size: 100%;
+  block-size: auto;
+  display: block;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* -----------------------------------
+  2. @FONT-FACE (Font imports)
+  ------------------------------------ */
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/Manrope-Medium.ttf") format(trueType);
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/Manrope-Bold.ttf") format(trueType);
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* -----------------------------------
+  3. GLOBAL STYLES
+  ------------------------------------ */
+
+html {
+  font-size: var(--fs-base); /* base for rem units */
+}
+
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  color: var(--clr-text-dark);
+  background-color: var(--clr-bg-body);
+}
+
+/* -----------------------------------
+  4. BASE UTILITIES
+  ------------------------------------ */
+
+/* Visually hidden but accessible to screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

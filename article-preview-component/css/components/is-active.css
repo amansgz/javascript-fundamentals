@@ -1,0 +1,64 @@
+/* ===================================
+   is-active.css  
+  ==================================== */
+
+/*---------------------------*\
+  #CLASSES-FOR-JAVASCRIPT 
+
+  When click the share button, 
+  the is-active class toggle: 
+  . the card footer background color,
+  . the author content hide,
+  . the social nav show
+\*---------------------------*/
+
+.is-active {
+  background-color: var(--clr-active-bg-dark);
+}
+
+.is-active .article__author-content {
+  display: none;
+}
+
+.is-active .article__nav {
+  display: flex;
+}
+
+.is-active .share-button {
+  background-color: var(--clr-active-button);
+}
+
+.is-active .share-icon {
+  color: var(--clr-active-icon);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-button,
+  .social__link {
+    transition-duration: 0.01ms;
+  }
+}
+
+/*-------------------------- *\
+  #MEDIA-QUERIES 
+\*---------------------------*/
+
+@media (min-width: 48rem) {
+  .is-active {
+    background-color: var(--clr-active-bg-white);
+  }
+
+  .is-active .article__author-content {
+    display: flex;
+  }
+}
+
+@media (min-width: 64rem) {
+  .is-active .article__nav {
+    inset-inline-start: 50%;
+  }
+
+  .is-active .article__nav::after {
+    transform: translateX(-50%);
+  }
+}
