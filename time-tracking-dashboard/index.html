@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor - Time Tracking Dashboard</title>
+
+    <meta name="description" content="Solution to Time Tracking Dashboard challenge on Frontend Mentor.">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <link rel="stylesheet" href="./css/dashboard-header.css">
+    <link rel="stylesheet" href="./css/selector-buttons.css">
+    <link rel="stylesheet" href="./css/card.css">
+    <link rel="stylesheet" href="./css/media-queries.css">
+
+    <script src="./js/app.js" defer></script>
+
+</head>
+
+<body>
+
+    <main>
+
+        <section class="dashboard-section">
+
+            <!-- grid container start -->
+            <div class="grid-container">
+
+                <!-- dashboard header start -->
+                <div class="dashboard__header">
+
+                    <div class="dashboard__profile">
+
+                        <img src="./assets/images/image-jeremy.png" alt="Jeremy Robson" class="avatar">
+
+                        <div>
+                            <h1 class="dashboard__title">
+                                Report for
+                            </h1>
+                            <span class="dashboard__profile-name">Jeremy Robson</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="timeframe-selector">
+
+                        <button class="timeframe-btn" data-timeframe="daily" type="button">Daily</button>
+                        <button class="timeframe-btn active" data-timeframe="weekly" type="button">Weekly</button>
+                        <button class="timeframe-btn" data-timeframe="monthly" type="button">Monthly</button>
+
+                    </div>
+
+                </div>
+                <!-- dashboard header end -->
+
+
+                <div class="content  grid-cards" id="content"></div>
+
+            </div>
+            <!-- grid container end -->
+
+        </section>
+
+    </main>
+
+
+
+
+
+    <footer class="footer">
+
+        <small class="attribution">
+            Challenge by <a class="attribution__link" href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+                rel="noopener noreferrer">Frontend Mentor</a>.
+
+            Coded by
+            <a class="attribution__link" href="https://github.com/amansgz" target="_blank" rel="noopener noreferrer">
+                @amansgz</a>
+        </small>
+
+    </footer>
+
+
+</body>
+
+</html>

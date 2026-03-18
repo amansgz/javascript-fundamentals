@@ -1,0 +1,131 @@
+/** 
+* CONTENTS
+*
+* RESET
+* GLOBAL-STYLES
+* LAYOUT
+* ATTRIBUTION
+* ERROR
+*
+**/
+
+/*-------------------------- *\
+  #RESET 
+\*-------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/*-------------------------- *\
+  #GLOBAL-STYLES 
+\*-------------------------- */
+
+:root {
+  /* Colors */
+
+  --purple-600: hsl(246, 80%, 60%);
+  --orange-300: hsl(15, 100%, 70%); /* work */
+  --blue-300: hsl(195, 74%, 62%); /* play */
+  --pink-400: hsl(348, 100%, 68%); /* study */
+  --green-400: hsl(145, 58%, 55%); /* exercise */
+  --purple-700: hsl(264, 64%, 52%); /* social */
+  --yellow-300: hsl(43, 84%, 65%); /* self care */
+
+  --navy-950: hsl(226, 43%, 10%);
+  --navy-900: hsl(235, 46%, 20%);
+  --purple-500: hsl(235, 45%, 61%);
+  --navy-200: hsl(236, 100%, 87%);
+  --white: hsl(0, 0%, 100%);
+
+  /* Fonts */
+
+  --ff-body: "Rubik", sans-serif;
+
+  --fs-heading: 18px;
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+}
+
+body {
+  font-family: var(--ff-body);
+}
+
+/*-------------------------- *\
+  #LAYOUT
+\*-------------------------- */
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-section {
+  background-color: var(--navy-950);
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+
+  min-block-size: 100dvh;
+  padding: 1rem;
+}
+
+.grid-cards {
+  display: grid;
+  gap: 2rem;
+}
+
+.footer {
+  padding: 1rem;
+
+  text-align: center;
+  background-color: var(--navy-950);
+}
+
+/*--------------------------*\
+  #ATTRIBUTION 
+\*--------------------------*/
+
+.attribution {
+  font-size: 0.8rem;
+  font-weight: var(--fw-medium);
+  color: var(--navy-200);
+}
+
+.attribution__link {
+  text-decoration: none;
+  color: var(--navy-200);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.attribution__link:hover,
+.attribution__link:focus-visible {
+  color: var(--blue-300);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .attribution__link {
+    transition-duration: 0.01ms;
+  }
+}
+
+/*-------------------------- *\
+  #ERROR
+\*-------------------------- */
+
+.error {
+  inline-size: 10rem;
+  font-size: 1rem;
+  color: var(--white);
+}
